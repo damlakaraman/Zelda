@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Press Start 2P', system-ui, sans-serif !important;
+    cursor: url('https://cur.cursors-4u.net/games/gam-4/gam372.cur'), auto;
+}
+canvas {
+    display: block;
+}
